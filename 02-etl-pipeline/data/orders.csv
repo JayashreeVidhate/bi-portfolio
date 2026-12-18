@@ -1,0 +1,5 @@
+OrderID,CustomerName,OrderDate,Amount
+1001,Alice Meier,2025-02-10,145.00
+1002,Bruno Schmidt,2025-02-11,280.50
+1003,Clara Weber,2025-02-15,99.90
+1004,David Klein,2025-03-02,410.00
